@@ -26,19 +26,15 @@
 
 ### 🔹 Terraform AWS Infrastructure
 Production-grade AWS setup using ALB and Auto Scaling  
-👉 (Add your repo link here)
 
 ### 🔹 AWS WordPress Deployment
 Deployed scalable WordPress with RDS and Auto Scaling  
-👉 (Add your repo link here)
 
 ### 🔹 Dockerized Python Application
 Optimized containerized application for production  
-👉 (Add your repo link here)
 
 ### 🔹 CI/CD Pipeline Automation
 Automated build and deployment using Jenkins  
-👉 (Add your repo link here)
 
 ---
 
